@@ -1,0 +1,153 @@
+{
+  "frame_size": [
+    640,
+    448
+  ],
+  "body_anchor": [
+    224,
+    376
+  ],
+  "scale_multiplier": 3,
+  "sprite_offset_right": [
+    96,
+    -152
+  ],
+  "animations": {
+    "stand": {
+      "frames": 1,
+      "size_px": [
+        640,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    },
+    "guard": {
+      "frames": 1,
+      "size_px": [
+        640,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    },
+    "walk": {
+      "frames": 8,
+      "size_px": [
+        5120,
+        448
+      ],
+      "minimum_clear_edge_px": 69
+    },
+    "jump": {
+      "frames": 7,
+      "size_px": [
+        4480,
+        448
+      ],
+      "minimum_clear_edge_px": 46
+    },
+    "get_hit": {
+      "frames": 7,
+      "size_px": [
+        4480,
+        448
+      ],
+      "minimum_clear_edge_px": 69
+    },
+    "blades_attack": {
+      "frames": 4,
+      "size_px": [
+        2560,
+        448
+      ],
+      "minimum_clear_edge_px": 65
+    },
+    "blades_special": {
+      "frames": 5,
+      "size_px": [
+        3200,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    },
+    "purple_blades_attack": {
+      "frames": 4,
+      "size_px": [
+        2560,
+        448
+      ],
+      "minimum_clear_edge_px": 75
+    },
+    "purple_blades_special": {
+      "frames": 5,
+      "size_px": [
+        3200,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    },
+    "gauntlet_attack": {
+      "frames": 4,
+      "size_px": [
+        2560,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    },
+    "gauntlet_special": {
+      "frames": 4,
+      "size_px": [
+        2560,
+        448
+      ],
+      "minimum_clear_edge_px": 69
+    },
+    "weapon_transition": {
+      "frames": 3,
+      "size_px": [
+        1920,
+        448
+      ],
+      "minimum_clear_edge_px": 75
+    },
+    "spear_attack": {
+      "frames": 8,
+      "size_px": [
+        5120,
+        448
+      ],
+      "minimum_clear_edge_px": 32
+    },
+    "shield_attack": {
+      "frames": 7,
+      "size_px": [
+        4480,
+        448
+      ],
+      "minimum_clear_edge_px": 69
+    },
+    "sword_attack": {
+      "frames": 5,
+      "size_px": [
+        3200,
+        448
+      ],
+      "minimum_clear_edge_px": 44
+    },
+    "sword_effect": {
+      "frames": 1,
+      "size_px": [
+        640,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    },
+    "ultimate_action": {
+      "frames": 3,
+      "size_px": [
+        1920,
+        448
+      ],
+      "minimum_clear_edge_px": 72
+    }
+  }
+}

@@ -1,0 +1,148 @@
+[gd_resource type="Resource" format=3 uid="uid://d1d2qe5t6p6nb"]
+
+[ext_resource type="Script" uid="uid://bhen4dji6lsoy" path="res://fighter_data.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cq08l1idv41x0" path="res://Kratos_Animation_Pack_3x/stand.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+character_id = &"kratos"
+display_name = "Kratos"
+portrait = ExtResource("2")
+portrait_region = Rect2(186, 208, 90, 90)
+style = "Weapon specialist · blades, spear and shield"
+art_directory = "res://Kratos_Animation_Pack_3x"
+sheets = {
+&"blades": ["blades_attack", 4, [0, 1, 2, 3], 12.0, false],
+&"block": ["guard", 1, [0], 6.0, true],
+&"chain": ["blades_special", 5, [0, 1, 2, 3, 4], 12.0, false],
+&"death": ["get_hit", 7, [2, 3, 4], 10.0, false],
+&"fall": ["jump", 7, [3, 4], 8.0, false],
+&"gauntlet": ["gauntlet_attack", 4, [0, 1, 2, 3], 12.0, false],
+&"gauntlet_power": ["gauntlet_special", 4, [0, 1, 2, 3], 12.0, false],
+&"hurt": ["get_hit", 7, [0, 1], 14.0, false],
+&"idle": ["stand", 1, [0], 6.0, true],
+&"jump": ["jump", 7, [0, 1, 2], 10.0, false],
+&"knockdown": ["get_hit", 7, [2, 3, 4], 14.0, false],
+&"land": ["jump", 7, [5, 6], 14.0, false],
+&"purple": ["purple_blades_attack", 4, [0, 1, 2, 3], 12.0, false],
+&"purple_chain": ["purple_blades_special", 5, [0, 1, 2, 3, 4], 12.0, false],
+&"recover": ["get_hit", 7, [5, 6], 13.0, false],
+&"run": ["walk", 8, [0, 1, 2, 3, 4, 5, 6, 7], 12.0, true],
+&"shield": ["shield_attack", 7, [0, 1, 2, 3, 4, 5, 6], 12.0, false],
+&"spear": ["spear_attack", 8, [0, 1, 2, 3, 4, 5, 6, 7], 12.0, false],
+&"sword": ["sword_attack", 5, [0, 1, 2, 3, 4], 12.0, false],
+&"sword_effect": ["sword_effect", 1, [0], 12.0, false],
+&"transition": ["weapon_transition", 3, [0, 1, 2], 12.0, false],
+&"ultimate": ["ultimate_action", 3, [0, 1, 2], 12.0, false]
+}
+frame_pivots = {
+&"death": [Vector2(214, 376), Vector2(214, 376), Vector2(214, 379)],
+&"fall": [Vector2(214, 319), Vector2(214, 376)],
+&"jump": [Vector2(214, 376), Vector2(214, 295), Vector2(214, 235)],
+&"knockdown": [Vector2(214, 376), Vector2(214, 376), Vector2(214, 379)],
+&"land": [Vector2(214, 376), Vector2(214, 376)],
+&"run": [Vector2(214, 376), Vector2(214, 376), Vector2(214, 376), Vector2(214, 373), Vector2(214, 376), Vector2(214, 376), Vector2(214, 379), Vector2(214, 379)],
+&"spear": [Vector2(214, 373), Vector2(214, 373), Vector2(214, 373), Vector2(214, 379), Vector2(214, 388), Vector2(214, 391), Vector2(214, 385), Vector2(214, 394)]
+}
+attack_clips = {
+&"air": &"blades",
+&"barrage": &"ultimate",
+&"dash": &"blades",
+&"fire": &"shield",
+&"fly": &"spear",
+&"heavy": &"gauntlet",
+&"hook": &"purple",
+&"jab": &"blades",
+&"kick": &"spear",
+&"roundhouse": &"chain",
+&"slam": &"sword",
+&"sweep": &"chain",
+&"throw": &"gauntlet",
+&"tornado": &"purple_chain",
+&"upper": &"gauntlet_power"
+}
+contact_frames = {
+&"blades": 2,
+&"chain": 3,
+&"gauntlet": 2,
+&"gauntlet_power": 2,
+&"purple": 2,
+&"purple_chain": 3,
+&"shield": 4,
+&"spear": 4,
+&"sword": 2,
+&"ultimate": 2
+}
+weapon_frames = {
+&"blades": {
+2: [Vector2(504, 263), Vector2(562, 247), 13.0],
+3: [Vector2(344, 287), Vector2(409, 273), 12.0]
+},
+&"chain": {
+2: [Vector2(238, 281), Vector2(302, 251), 18.0],
+3: [Vector2(503, 278), Vector2(554, 263), 12.0],
+4: [Vector2(431, 262), Vector2(493, 247), 11.0]
+},
+&"gauntlet": {
+2: [Vector2(305, 260), Vector2(363, 258), 27.0]
+},
+&"gauntlet_power": {
+1: [Vector2(285, 263), Vector2(344, 263), 24.0],
+2: [Vector2(282, 263), Vector2(344, 258), 24.0]
+},
+&"purple": {
+2: [Vector2(504, 255), Vector2(548, 273), 11.0],
+3: [Vector2(352, 283), Vector2(396, 293), 10.0]
+},
+&"purple_chain": {
+2: [Vector2(235, 281), Vector2(302, 250), 18.0],
+3: [Vector2(499, 279), Vector2(542, 294), 13.0],
+4: [Vector2(429, 257), Vector2(481, 270), 11.0]
+},
+&"shield": {
+2: [Vector2(279, 266), Vector2(365, 308), 23.0],
+3: [Vector2(280, 272), Vector2(465, 289), 28.0],
+4: [Vector2(281, 275), Vector2(512, 302), 35.0],
+5: [Vector2(280, 279), Vector2(509, 293), 26.0],
+6: [Vector2(280, 284), Vector2(501, 313), 28.0]
+},
+&"spear": {
+2: [Vector2(311, 270), Vector2(419, 267), 10.0],
+3: [Vector2(311, 272), Vector2(431, 267), 11.0],
+4: [Vector2(336, 282), Vector2(440, 276), 12.0],
+5: [Vector2(335, 275), Vector2(439, 270), 11.0],
+6: [Vector2(335, 268), Vector2(433, 263), 11.0],
+7: [Vector2(329, 268), Vector2(433, 265), 10.0]
+},
+&"sword": {
+2: [Vector2(252, 318), Vector2(386, 345), 18.0],
+3: [Vector2(257, 315), Vector2(387, 337), 16.0],
+4: [Vector2(234, 306), Vector2(353, 286), 16.0]
+},
+&"ultimate": {
+2: [Vector2(225, 270), Vector2(348, 291), 30.0]
+}
+}
+weapon_entry = {
+&"blades": [Vector2(263, 272), Vector2(282, 254), 11.0],
+&"purple": [Vector2(263, 266), Vector2(279, 274), 11.0]
+}
+projected_clips = Array[StringName]([&"ultimate"])
+move_overrides = {
+&"barrage": ["Wrath Unleashed", 37, 28, 9, 47, 144, 115, 625, -215, 0.57, 16, 80, "ultimate knockdown"],
+&"fire": ["Shield Pulse", 23, 21, 6, 35, 214, 105, 440, -125, 0.48, 12, 34, "special"],
+&"heavy": ["Heavy Gauntlet", 18, 15, 5, 27, 120, 73, 350, -65, 0.34, 20, 0, ""],
+&"hook": ["Purple Blades", 10, 8, 5, 17, 168, 69, 181, 0, 0.26, 6, 0, ""],
+&"jab": ["Chained Blades", 7, 8, 5, 15, 375, 66, 135, 0, 0.23, 4, 0, ""],
+&"kick": ["Spear Thrust", 10, 12, 5, 20, 211, 66, 205, 0, 0.29, 12, 0, ""],
+&"roundhouse": ["Extended Chain", 16, 15, 5, 25, 248, 84, 325, -85, 0.34, 19, 0, ""],
+&"slam": ["Sword Slam", 18, 13, 8, 27, 168, 149, 290, 160, 0.43, 21, 0, "low knockdown"]
+}
+cue_overrides = {
+&"heavy": &"heavy",
+&"kick": &"swing"
+}
+animation_fallbacks = {
+&"crouch": &"block",
+&"victory": &"idle"
+}

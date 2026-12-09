@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://bmwa3v0mbppu"]
+
+[ext_resource type="Texture2D" uid="uid://dqhce6ogv7br" path="res://Sheep_Grass.png" id="1_0sl4e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqjq8"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhocy"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y540r"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0miv"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqpc1"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8oqko"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_70b2t"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbxcv"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_totov"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(1024, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6c6nw"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(1152, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbgp1"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(1280, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fasf2"]
+atlas = ExtResource("1_0sl4e")
+region = Rect2(1408, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_et82g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xqjq8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhocy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y540r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0miv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sqpc1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8oqko")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_70b2t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbxcv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_totov")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6c6nw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lbgp1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fasf2")
+}],
+"loop": 1,
+"name": &"graze",
+"speed": 5.0
+}]
+
+[node name="sheep" type="Node2D" unique_id=1507555279]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2102161557]
+sprite_frames = SubResource("SpriteFrames_et82g")
+animation = &"graze"
+autoplay = "graze"
+frame_progress = 0.20784923

@@ -1,0 +1,164 @@
+[gd_scene format=3 uid="uid://13bcpyu0wc1g"]
+
+[ext_resource type="PackedScene" uid="uid://crm3qt5g08pfx" path="res://player_1.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://bilgmmb5do1th" path="res://hud.gd" id="1_kek77"]
+[ext_resource type="Texture2D" uid="uid://cuocpqbe27rlf" path="res://background.jpg" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://cdwybvcexlbem" path="res://Plants/Plant1.png" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://dr727g7i57uxy" path="res://Plants/00.png" id="3_272bh"]
+[ext_resource type="Texture2D" uid="uid://duwmgitrg4iur" path="res://Plants/01.png" id="4_5vw27"]
+[ext_resource type="Texture2D" uid="uid://ba8n7e3v11mnu" path="res://Plants/Plant3.png" id="4_lquwl"]
+[ext_resource type="Texture2D" uid="uid://rooqbyr30ovo" path="res://Plants/Plant2.png" id="7_kek77"]
+[ext_resource type="PackedScene" uid="uid://bmwa3v0mbppu" path="res://sheep.tscn" id="8_5vw27"]
+[ext_resource type="Texture2D" uid="uid://by8ygv8hgneqq" path="res://images.jpg" id="11_efxa6"]
+[ext_resource type="Script" uid="uid://bqaud0fgbgtpm" path="res://fight_stage.gd" id="stage"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_et82g"]
+size = Vector2(1150, 161)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fulxl"]
+size = Vector2(80, 232)
+
+[node name="main" type="Node2D" unique_id=1927361516]
+script = ExtResource("stage")
+metadata/_edit_group_ = true
+metadata/_edit_horizontal_guides_ = [-5.0]
+
+[node name="CharacterBody2D" type="StaticBody2D" parent="." unique_id=1065860556]
+position = Vector2(1, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=268363991]
+position = Vector2(577, 658)
+shape = SubResource("RectangleShape2D_et82g")
+
+[node name="player1" parent="." unique_id=465119498 instance=ExtResource("1_ig7tw")]
+position = Vector2(318, 575)
+
+[node name="player2" parent="." unique_id=2093170317 instance=ExtResource("1_ig7tw")]
+position = Vector2(824, 575)
+player_id = 2
+
+[node name="background" type="Sprite2D" parent="." unique_id=1893653183]
+z_index = -10
+position = Vector2(581, 349.87497)
+scale = Vector2(1.7929022, 1.7993057)
+texture = ExtResource("2_0xm2m")
+
+[node name="LeftTree" type="StaticBody2D" parent="." unique_id=1300905810]
+
+[node name="Sprite2D" type="Sprite2D" parent="LeftTree" unique_id=1769041600]
+position = Vector2(36.0521, 385.6432)
+scale = Vector2(2.2732594, 2.666417)
+texture = ExtResource("3_272bh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftTree" unique_id=923855008]
+position = Vector2(-22, 495)
+shape = SubResource("RectangleShape2D_fulxl")
+disabled = true
+
+[node name="LeftTree2" type="StaticBody2D" parent="." unique_id=2007151560]
+
+[node name="Sprite2D" type="Sprite2D" parent="LeftTree2" unique_id=1521712606]
+position = Vector2(1138.2344, 351.89423)
+scale = Vector2(2.4149716, 2.5582392)
+texture = ExtResource("4_5vw27")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftTree2" unique_id=1026316569]
+position = Vector2(1169, 501)
+shape = SubResource("RectangleShape2D_fulxl")
+disabled = true
+
+[node name="bush" type="StaticBody2D" parent="." unique_id=230013974]
+
+[node name="Sprite2D" type="Sprite2D" parent="bush" unique_id=644761775]
+position = Vector2(836, 491.00003)
+scale = Vector2(4.3125, 4.9583335)
+texture = ExtResource("4_lquwl")
+
+[node name="bush2" type="StaticBody2D" parent="." unique_id=147620368]
+
+[node name="Sprite2D" type="Sprite2D" parent="bush2" unique_id=1626742292]
+position = Vector2(527, 497.00003)
+scale = Vector2(4.3125, 4.9583335)
+texture = ExtResource("4_lquwl")
+
+[node name="bush3" type="StaticBody2D" parent="." unique_id=816098715]
+
+[node name="Sprite2D" type="Sprite2D" parent="bush3" unique_id=2073634572]
+position = Vector2(227.99995, 497.00003)
+scale = Vector2(4.3125, 4.9583335)
+texture = ExtResource("4_lquwl")
+
+[node name="grass" type="StaticBody2D" parent="." unique_id=1242955685]
+position = Vector2(362, 609)
+
+[node name="Sprite2D" type="Sprite2D" parent="grass" unique_id=489190783]
+z_index = -8
+position = Vector2(22.499987, -161.86719)
+scale = Vector2(3.3541665, 4.6721997)
+texture = ExtResource("3_1bvp3")
+
+[node name="grass2" type="StaticBody2D" parent="." unique_id=2036770540]
+position = Vector2(362, 609)
+
+[node name="Sprite2D" type="Sprite2D" parent="grass2" unique_id=859365660]
+z_index = -8
+position = Vector2(385.44528, -135.86719)
+scale = Vector2(3.1897795, 3.4638672)
+texture = ExtResource("7_kek77")
+
+[node name="grass3" type="StaticBody2D" parent="." unique_id=1782531823]
+position = Vector2(362, 609)
+
+[node name="Sprite2D" type="Sprite2D" parent="grass3" unique_id=1885950735]
+z_index = -9
+position = Vector2(600, -180)
+scale = Vector2(1.3623319, 1.2322274)
+texture = ExtResource("4_5vw27")
+
+[node name="grass4" type="StaticBody2D" parent="." unique_id=88786914]
+position = Vector2(362, 609)
+
+[node name="Sprite2D" type="Sprite2D" parent="grass4" unique_id=1509544360]
+z_index = -9
+position = Vector2(-97, -187)
+scale = Vector2(1.3623319, 1.2322274)
+texture = ExtResource("4_5vw27")
+
+[node name="grass5" type="StaticBody2D" parent="." unique_id=1715556242]
+position = Vector2(362, 609)
+
+[node name="Sprite2D" type="Sprite2D" parent="grass5" unique_id=2111776490]
+z_index = -9
+position = Vector2(308, -129)
+scale = Vector2(1.3623319, 1.2322274)
+texture = ExtResource("4_5vw27")
+
+[node name="sheep" parent="." unique_id=1507555279 instance=ExtResource("8_5vw27")]
+z_index = -10
+position = Vector2(88, 540)
+
+[node name="sheep2" parent="." unique_id=656097759 instance=ExtResource("8_5vw27")]
+z_index = -8
+position = Vector2(609, 537)
+
+[node name="sheep3" parent="." unique_id=255723771 instance=ExtResource("8_5vw27")]
+z_index = -9
+position = Vector2(1042, 559)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=2040673145]
+script = ExtResource("1_kek77")
+
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=1888574845]
+visible = false
+
+[node name="Background" type="TextureRect" parent="." unique_id=1596445916]
+self_modulate = Color(0.5019608, 0.5019608, 0.5019608, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("11_efxa6")
+expand_mode = 1
+stretch_mode = 6

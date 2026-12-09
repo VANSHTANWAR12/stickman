@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bbkvv7802dy21"]
+
+[ext_resource type="Script" uid="uid://b20bhcxn75bv4" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://by8ygv8hgneqq" path="res://images.jpg" id="2_ouk20"]
+
+[node name="MainMenu" type="Control" unique_id=770662872]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 376.0
+offset_top = 186.0
+offset_right = -270.0
+offset_bottom = -137.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lti8b")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=276191698]
+layout_mode = 0
+offset_left = -172.0
+offset_top = 61.0
+offset_right = 566.0
+offset_bottom = 426.0
+
+[node name="1 VS 1" type="Button" parent="VBoxContainer" unique_id=767480336]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "1 VS 1"
+
+[node name="VS  CPU" type="Button" parent="VBoxContainer" unique_id=841395373]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "VS CPU"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1058741332]
+z_index = -10
+layout_mode = 0
+offset_left = -367.0
+offset_top = -184.0
+offset_right = 780.0
+offset_bottom = 455.0
+mouse_filter = 2
+texture = ExtResource("2_ouk20")
